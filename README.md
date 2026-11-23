@@ -1,6 +1,6 @@
 # Hi, I'm Precious Imoh 👋
 
-**Fullstack Developer | Software Developer**
+**Fullstack Developer | Software Engineer**
 
 I'm a passionate software developer with expertise in modern web technologies. I enjoy building user-centric applications and contributing to open-source projects. Currently open to freelance opportunities and collaborative projects.
 
