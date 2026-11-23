@@ -1,4 +1,4 @@
-# Hi, I'm Imoh 👋
+# Hi, I'm Precious Imoh 👋
 
 **Fullstack Developer | Software Developer**
 
